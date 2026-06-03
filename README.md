@@ -5,6 +5,16 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Skill: Hermes](https://img.shields.io/badge/skill-hermes--agent-blueviolet)](https://hermes-agent.nousresearch.com)
 
+## One-Click Install
+
+```bash
+# Option 1: Hermes user (recommended)
+hermes skills tap add caspian-fong/wsl-windows-proxy
+
+# Option 2: No Hermes? Direct install
+curl -sSL https://github.com/caspian-fong/wsl-windows-proxy/raw/main/install.sh | bash
+```
+
 ## The Problem
 
 **WSL2 has its own network namespace.** When you install a proxy client like Hiddify or Clash on Windows, it binds to `127.0.0.1` on the Windows side — which is completely invisible from WSL's separate virtual network adapter.
